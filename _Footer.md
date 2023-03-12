@@ -1,0 +1,1 @@
+How does Qwotable get his data?
