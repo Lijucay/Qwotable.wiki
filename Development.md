@@ -1,0 +1,1 @@
+The development page will talk about inner workings of Qwotable
